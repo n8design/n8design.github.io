@@ -5,8 +5,8 @@
   <title>Page not found</title>
   <meta name="robots" content="noindex">
   <script>
-    // The Pattern Dump demo moved from /pattern-dump-demo/ to its own domain: every old address goes to the same
-    // page there.
+    // The Pattern Dump demo moved from /pattern-dump-demo/ to its own domain: every old address under it goes to the
+    // same page there. Any other missing address stays here, as a plain 404.
     var old = "/pattern-dump-demo/";
     if (location.pathname.indexOf(old) === 0) {
       location.replace("https://demo.pattern-dump.design/" + location.pathname.slice(old.length) + location.search + location.hash);
@@ -15,7 +15,6 @@
 </head>
 <body>
   <h1>Page not found</h1>
-  <p>Looking for the Pattern Dump demo? It is at <a href="https://demo.pattern-dump.design/">demo.pattern-dump.design</a>.</p>
-  <p><a href="https://lab.n8d.studio/">lab.n8d.studio</a></p>
+  <p><a href="/">Go to the home page</a></p>
 </body>
 </html>
